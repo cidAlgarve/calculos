@@ -1,2 +1,26 @@
-# calculos
-Aplicação C# para efetuar diversos tipos de cálculos
+# calculos :1234:
+Aplicação C# para efetuar diversos tipos de cálculos.
+![Aplicação Cálculos](aplicacao-calculos.png)
+Desenvolvida no *âmbito* da **_ação de Formação_** **Introdução ao Git e GitHub**
+
+## Operações suportadas
+Neste momento esta aplicação implementa as seguintes operações:
+- soma
+- subtração
+- conversão de temperaturas
+    - celsius :arrow_right: fahrenheit
+    - fahrenheit :arrow_right: celsius
+- conversão de milhas
+    - metros :arrow_right: milhas
+    - milhas :arrow_right: metros
+
+## Tecnologias utilizadas neste projeto
+- visual Studio
+- C#
+- Git
+- GitHub Desktop
+- Plataforma GitHub
+
+
+
+[def]: aplicacao-calculos.png
